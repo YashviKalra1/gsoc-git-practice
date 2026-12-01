@@ -1,1 +1,2 @@
 Day 2:Learning Git Commits
+goal: gsoc 2027 at 1 hr/dat
