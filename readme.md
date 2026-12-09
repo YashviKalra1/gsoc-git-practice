@@ -1,1 +1,1 @@
-# gsoc 2027 practice - track b
+#gsoc 2027 practice - track a & b
