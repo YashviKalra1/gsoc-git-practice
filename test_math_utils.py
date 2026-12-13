@@ -1,6 +1,6 @@
 import pytest
 
-from math_utils import add_numbers, multiply_numbers
+from math_utils import add_numbers, divide_numbers, multiply_numbers
 
 
 def test_add_negative():
@@ -22,3 +22,12 @@ def test_multiply_basic():
 def test_multiply_by_zero():
     assert multiply_numbers(10, 0) == 0
     assert multiply_numbers(0, -7) == 0
+
+
+def test_divide_basic():
+    assert divide_numbers(10, 2) == 5
+
+
+def test_divide_by_zero():
+    with pytest.raises(ValueError):
+        divide_numbers(10, 0)
